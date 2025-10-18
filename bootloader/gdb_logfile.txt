@@ -1,0 +1,1034 @@
+/home/test/.gdbinit:21: Error in sourced command file:
+ssvesc.elf: No such file or directory.
+Reading symbols from /home/test/zephyrproject/fse_pb_bootloader/bootloader/build/zephyr/zephyr.elf...
+Remote debugging using :3333
+z_arm_reset () at /home/test/zephyrproject/zephyr/arch/arm/core/cortex_m/reset.S:147
+147	    ldr r0, =z_main_stack + CONFIG_MAIN_STACK_SIZE
+Loading section rom_start, size 0x188 lma 0x8000000
+Loading section text, size 0x602c lma 0x8000188
+Loading section .ARM.exidx, size 0x8 lma 0x80061b4
+Loading section initlevel, size 0x38 lma 0x80061bc
+Loading section device_area, size 0x60 lma 0x80061f4
+Loading section sw_isr_table, size 0x290 lma 0x8006254
+Loading section flash_driver_api_area, size 0x18 lma 0x80064e4
+Loading section clock_control_driver_api_area, size 0x1c lma 0x80064fc
+Loading section log_const_area, size 0x8 lma 0x8006518
+Loading section rodata, size 0x968 lma 0x8006520
+Loading section datas, size 0x64 lma 0x8006e88
+Loading section device_states, size 0x8 lma 0x8006eec
+Loading section .last_section, size 0x4 lma 0x8006ef4
+Start address 0x0800196c, load size 28408
+Transfer rate: 20 KB/sec, 2029 bytes/write.
+Breakpoint 1 at 0x800045c: file /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c, line 510.
+Note: automatically using hardware breakpoints for read-only addresses.
+Continuing.
+
+Breakpoint 1, main () at /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c:510
+510	    BOOT_LOG_INF("Starting bootloader");
+halted: PC: 0x0800045e
+halted: PC: 0x08000460
+halted: PC: 0x08000462
+halted: PC: 0x08000464
+halted: PC: 0x0800462a
+520	    os_heap_init();
+Detaching from program: /home/test/zephyrproject/fse_pb_bootloader/bootloader/build/zephyr/zephyr.elf, Remote target
+[Inferior 1 (Remote target) detached]
+/home/test/.gdbinit:21: Error in sourced command file:
+ssvesc.elf: No such file or directory.
+Reading symbols from /home/test/zephyrproject/fse_pb_bootloader/bootloader/build/zephyr/zephyr.elf...
+Remote debugging using :3333
+z_arm_reset () at /home/test/zephyrproject/zephyr/arch/arm/core/cortex_m/reset.S:147
+Loading section rom_start, size 0x188 lma 0x8000000
+Loading section text, size 0x602c lma 0x8000188
+Loading section .ARM.exidx, size 0x8 lma 0x80061b4
+Loading section initlevel, size 0x38 lma 0x80061bc
+Loading section device_area, size 0x60 lma 0x80061f4
+Loading section sw_isr_table, size 0x290 lma 0x8006254
+Loading section flash_driver_api_area, size 0x18 lma 0x80064e4
+Loading section clock_control_driver_api_area, size 0x1c lma 0x80064fc
+Loading section log_const_area, size 0x8 lma 0x8006518
+Loading section rodata, size 0x968 lma 0x8006520
+Loading section datas, size 0x64 lma 0x8006e88
+Loading section device_states, size 0x8 lma 0x8006eec
+Loading section .last_section, size 0x4 lma 0x8006ef4
+Start address 0x0800196c, load size 28408
+Transfer rate: 20 KB/sec, 2029 bytes/write.
+Breakpoint 1 at 0x800045c: file /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c, line 510.
+Note: automatically using hardware breakpoints for read-only addresses.
+Continuing.
+
+Breakpoint 1, main () at /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c:510
+halted: PC: 0x0800045e
+halted: PC: 0x08000460
+halted: PC: 0x08000462
+halted: PC: 0x08000464
+halted: PC: 0x0800462a
+halted: PC: 0x08000564
+halted: PC: 0x0800046e
+halted: PC: 0x08000e50
+halted: PC: 0x08000474
+halted: PC: 0x08000476
+halted: PC: 0x08000478
+halted: PC: 0x0800047a
+/home/test/.gdbinit:21: Error in sourced command file:
+ssvesc.elf: No such file or directory.
+Reading symbols from /home/test/zephyrproject/fse_pb_bootloader/bootloader/build/zephyr/zephyr.elf...
+Remote debugging using :3333
+z_arm_reset () at /home/test/zephyrproject/zephyr/arch/arm/core/cortex_m/reset.S:147
+Loading section rom_start, size 0x188 lma 0x8000000
+Loading section text, size 0x602c lma 0x8000188
+Loading section .ARM.exidx, size 0x8 lma 0x80061b4
+Loading section initlevel, size 0x38 lma 0x80061bc
+Loading section device_area, size 0x60 lma 0x80061f4
+Loading section sw_isr_table, size 0x290 lma 0x8006254
+Loading section flash_driver_api_area, size 0x18 lma 0x80064e4
+Loading section clock_control_driver_api_area, size 0x1c lma 0x80064fc
+Loading section log_const_area, size 0x8 lma 0x8006518
+Loading section rodata, size 0x968 lma 0x8006520
+Loading section datas, size 0x64 lma 0x8006e88
+Loading section device_states, size 0x8 lma 0x8006eec
+Loading section .last_section, size 0x4 lma 0x8006ef4
+Start address 0x0800196c, load size 28408
+Transfer rate: 20 KB/sec, 2029 bytes/write.
+Breakpoint 1 at 0x800045c: file /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c, line 510.
+Note: automatically using hardware breakpoints for read-only addresses.
+Continuing.
+
+Breakpoint 1, main () at /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c:510
+halted: PC: 0x0800045e
+halted: PC: 0x08000460
+halted: PC: 0x08000462
+halted: PC: 0x08000464
+halted: PC: 0x0800462a
+halted: PC: 0x08000564
+halted: PC: 0x0800046e
+halted: PC: 0x08000e50
+boot_go (rsp=rsp@entry=0x2000591c <z_main_stack+10148>) at /home/test/zephyrproject/bootloader/mcuboot/boot/bootutil/src/loader.c:3109
+halted: PC: 0x08000e52
+halted: PC: 0x08000e54
+halted: PC: 0x08000e56
+halted: PC: 0x08004386
+halted: PC: 0x08000e5c
+halted: PC: 0x08000e5e
+halted: PC: 0x08000bf4
+context_boot_go (state=0x20000df8 <boot_data>, rsp=0x2000591c <z_main_stack+10148>) at /home/test/zephyrproject/bootloader/mcuboot/boot/bootutil/src/loader.c:2253
+halted: PC: 0x08000bf6
+halted: PC: 0x08000bf8
+halted: PC: 0x08000bfa
+halted: PC: 0x08000bfc
+halted: PC: 0x0800445e
+halted: PC: 0x08000c02
+halted: PC: 0x08000c0e
+context_boot_go (rsp=0x2000591c <z_main_stack+10148>, state=0x20000df8 <boot_data>) at /home/test/zephyrproject/bootloader/mcuboot/boot/bootutil/src/loader.c:2277
+halted: PC: 0x08000c10
+halted: PC: 0x080009b4
+$1 = {imgs = {{{hdr = {ih_magic = 0x0, ih_load_addr = 0x0, ih_hdr_size = 0x0, ih_protect_tlv_size = 0x0, ih_img_size = 0x0, ih_flags = 0x0, ih_ver = {iv_major = 0x0, iv_minor = 0x0, iv_revision = 0x0, iv_build_num = 0x0}, _pad1 = 0x0}, area = 0x800655c <default_flash_map+16>, sectors = 0x200001f4 <sector_buffers>, num_sectors = 0x3}, {hdr = {ih_magic = 0x0, ih_load_addr = 0x0, ih_hdr_size = 0x0, ih_protect_tlv_size = 0x0, ih_img_size = 0x0, ih_flags = 0x0, ih_ver = {iv_major = 0x0, iv_minor = 0x0, iv_revision = 0x0, iv_build_num = 0x0}, _pad1 = 0x0}, area = 0x800656c <default_flash_map+32>, sectors = 0x200005f4 <sector_buffers+1024>, num_sectors = 0x3}}}, swap_type = "", write_sz = {0x1}}
+halted: PC: 0x08000c16
+halted: PC: 0x08000c18
+boot_prepare_image_for_update (bs=0x200058e0 <z_main_stack+10088>, state=0x20000df8 <boot_data>) at /home/test/zephyrproject/bootloader/mcuboot/boot/bootutil/src/loader.c:1974
+halted: PC: 0x08000c1a
+halted: PC: 0x08000c1c
+halted: PC: 0x08000c1e
+halted: PC: 0x0800439c
+halted: PC: 0x08000c24
+halted: PC: 0x08000c6c
+context_boot_go (rsp=0x2000591c <z_main_stack+10148>, state=0x20000df8 <boot_data>) at /home/test/zephyrproject/bootloader/mcuboot/boot/bootutil/src/loader.c:2290
+boot_prepare_image_for_update (bs=0x200058e0 <z_main_stack+10088>, state=0x20000df8 <boot_data>) at /home/test/zephyrproject/bootloader/mcuboot/boot/bootutil/src/loader.c:1996
+halted: PC: 0x08000c6e
+halted: PC: 0x08001050
+boot_slots_compatible (state=state@entry=0x20000df8 <boot_data>) at /home/test/zephyrproject/bootloader/mcuboot/boot/bootutil/src/bootutil_priv.h:501
+halted: PC: 0x08001052
+halted: PC: 0x08001054
+halted: PC: 0x08001056
+$2 = 0x3
+$3 = 0x3
+halted: PC: 0x08001058
+halted: PC: 0x0800105a
+halted: PC: 0x0800106e
+halted: PC: 0x08001070
+halted: PC: 0x080010a6
+halted: PC: 0x080010a8
+halted: PC: 0x080010aa
+halted: PC: 0x08001094
+halted: PC: 0x08001096
+halted: PC: 0x08001078
+halted: PC: 0x0800107a
+halted: PC: 0x0800107e
+halted: PC: 0x08001080
+halted: PC: 0x08001082
+halted: PC: 0x08001086
+halted: PC: 0x08001088
+halted: PC: 0x0800108a
+halted: PC: 0x0800108c
+/home/test/.gdbinit:21: Error in sourced command file:
+ssvesc.elf: No such file or directory.
+Reading symbols from /home/test/zephyrproject/fse_pb_bootloader/bootloader/build/zephyr/zephyr.elf...
+Remote debugging using :3333
+z_arm_reset () at /home/test/zephyrproject/zephyr/arch/arm/core/cortex_m/reset.S:147
+Loading section rom_start, size 0x188 lma 0x8000000
+Loading section text, size 0x602c lma 0x8000188
+Loading section .ARM.exidx, size 0x8 lma 0x80061b4
+Loading section initlevel, size 0x38 lma 0x80061bc
+Loading section device_area, size 0x60 lma 0x80061f4
+Loading section sw_isr_table, size 0x290 lma 0x8006254
+Loading section flash_driver_api_area, size 0x18 lma 0x80064e4
+Loading section clock_control_driver_api_area, size 0x1c lma 0x80064fc
+Loading section log_const_area, size 0x8 lma 0x8006518
+Loading section rodata, size 0x968 lma 0x8006520
+Loading section datas, size 0x64 lma 0x8006e88
+Loading section device_states, size 0x8 lma 0x8006eec
+Loading section .last_section, size 0x4 lma 0x8006ef4
+Start address 0x0800196c, load size 28408
+Transfer rate: 20 KB/sec, 2029 bytes/write.
+Breakpoint 1 at 0x800045c: file /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c, line 510.
+Note: automatically using hardware breakpoints for read-only addresses.
+Continuing.
+
+Breakpoint 1, main () at /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c:510
+halted: PC: 0x0800045e
+halted: PC: 0x08000460
+halted: PC: 0x08000462
+halted: PC: 0x08000464
+halted: PC: 0x0800462a
+halted: PC: 0x08000564
+halted: PC: 0x0800046e
+halted: PC: 0x08000e50
+boot_go (rsp=rsp@entry=0x2000591c <z_main_stack+10148>) at /home/test/zephyrproject/bootloader/mcuboot/boot/bootutil/src/loader.c:3109
+halted: PC: 0x08000e52
+halted: PC: 0x08000e54
+halted: PC: 0x08000e56
+halted: PC: 0x08004386
+halted: PC: 0x08000e5c
+halted: PC: 0x08000e5e
+halted: PC: 0x08000bf4
+context_boot_go (state=0x20000df8 <boot_data>, rsp=0x2000591c <z_main_stack+10148>) at /home/test/zephyrproject/bootloader/mcuboot/boot/bootutil/src/loader.c:2253
+halted: PC: 0x08000bf6
+halted: PC: 0x08000bf8
+halted: PC: 0x08000bfa
+halted: PC: 0x08000bfc
+halted: PC: 0x0800445e
+halted: PC: 0x08000c02
+halted: PC: 0x08000c0e
+context_boot_go (rsp=0x2000591c <z_main_stack+10148>, state=0x20000df8 <boot_data>) at /home/test/zephyrproject/bootloader/mcuboot/boot/bootutil/src/loader.c:2277
+halted: PC: 0x08000c10
+halted: PC: 0x080009b4
+halted: PC: 0x08000c16
+halted: PC: 0x08000c18
+boot_prepare_image_for_update (bs=0x200058e0 <z_main_stack+10088>, state=0x20000df8 <boot_data>) at /home/test/zephyrproject/bootloader/mcuboot/boot/bootutil/src/loader.c:1974
+halted: PC: 0x08000c1a
+halted: PC: 0x08000c1c
+halted: PC: 0x08000c1e
+halted: PC: 0x0800439c
+Undefined command: "".  Try "help".
+halted: PC: 0x08000c24
+halted: PC: 0x08000c6c
+context_boot_go (rsp=0x2000591c <z_main_stack+10148>, state=0x20000df8 <boot_data>) at /home/test/zephyrproject/bootloader/mcuboot/boot/bootutil/src/loader.c:2290
+boot_prepare_image_for_update (bs=0x200058e0 <z_main_stack+10088>, state=0x20000df8 <boot_data>) at /home/test/zephyrproject/bootloader/mcuboot/boot/bootutil/src/loader.c:1996
+halted: PC: 0x08000c6e
+halted: PC: 0x08001050
+boot_slots_compatible (state=state@entry=0x20000df8 <boot_data>) at /home/test/zephyrproject/bootloader/mcuboot/boot/bootutil/src/bootutil_priv.h:501
+halted: PC: 0x08001052
+halted: PC: 0x08001054
+halted: PC: 0x08001056
+halted: PC: 0x08001058
+halted: PC: 0x0800105a
+halted: PC: 0x0800106e
+halted: PC: 0x08001070
+halted: PC: 0x080010a6
+halted: PC: 0x080010a8
+halted: PC: 0x080010aa
+halted: PC: 0x08001094
+halted: PC: 0x08001096
+halted: PC: 0x08001078
+halted: PC: 0x0800107a
+halted: PC: 0x0800107e
+halted: PC: 0x08001080
+halted: PC: 0x08001082
+halted: PC: 0x08001086
+halted: PC: 0x08001088
+halted: PC: 0x0800108a
+halted: PC: 0x0800108c
+/home/test/.gdbinit:21: Error in sourced command file:
+ssvesc.elf: No such file or directory.
+Reading symbols from /home/test/zephyrproject/fse_pb_bootloader/bootloader/build/zephyr/zephyr.elf...
+Remote debugging using :3333
+z_arm_reset () at /home/test/zephyrproject/zephyr/arch/arm/core/cortex_m/reset.S:147
+Loading section rom_start, size 0x188 lma 0x8000000
+Loading section text, size 0x602c lma 0x8000188
+Loading section .ARM.exidx, size 0x8 lma 0x80061b4
+Loading section initlevel, size 0x38 lma 0x80061bc
+Loading section device_area, size 0x60 lma 0x80061f4
+Loading section sw_isr_table, size 0x290 lma 0x8006254
+Loading section flash_driver_api_area, size 0x18 lma 0x80064e4
+Loading section clock_control_driver_api_area, size 0x1c lma 0x80064fc
+Loading section log_const_area, size 0x8 lma 0x8006518
+Loading section rodata, size 0x968 lma 0x8006520
+Loading section datas, size 0x64 lma 0x8006e88
+Loading section device_states, size 0x8 lma 0x8006eec
+Loading section .last_section, size 0x4 lma 0x8006ef4
+Start address 0x0800196c, load size 28408
+Transfer rate: 20 KB/sec, 2029 bytes/write.
+Breakpoint 1 at 0x800045c: file /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c, line 510.
+Note: automatically using hardware breakpoints for read-only addresses.
+Continuing.
+
+Breakpoint 1, main () at /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c:510
+halted: PC: 0x0800045e
+halted: PC: 0x08000460
+halted: PC: 0x08000462
+halted: PC: 0x08000464
+halted: PC: 0x0800462a
+halted: PC: 0x08000564
+halted: PC: 0x0800046e
+halted: PC: 0x08000e50
+boot_go (rsp=rsp@entry=0x2000591c <z_main_stack+10148>) at /home/test/zephyrproject/bootloader/mcuboot/boot/bootutil/src/loader.c:3109
+halted: PC: 0x08000e52
+halted: PC: 0x08000e54
+halted: PC: 0x08000e56
+halted: PC: 0x08004386
+halted: PC: 0x08000e5c
+halted: PC: 0x08000e5e
+halted: PC: 0x08000bf4
+context_boot_go (state=0x20000df8 <boot_data>, rsp=0x2000591c <z_main_stack+10148>) at /home/test/zephyrproject/bootloader/mcuboot/boot/bootutil/src/loader.c:2253
+halted: PC: 0x08000bf6
+halted: PC: 0x08000bf8
+halted: PC: 0x08000bfa
+halted: PC: 0x08000bfc
+halted: PC: 0x0800445e
+halted: PC: 0x08000c02
+halted: PC: 0x08000c0e
+context_boot_go (rsp=0x2000591c <z_main_stack+10148>, state=0x20000df8 <boot_data>) at /home/test/zephyrproject/bootloader/mcuboot/boot/bootutil/src/loader.c:2277
+halted: PC: 0x08000c10
+halted: PC: 0x080009b4
+halted: PC: 0x08000c16
+halted: PC: 0x08000c18
+boot_prepare_image_for_update (bs=0x200058e0 <z_main_stack+10088>, state=0x20000df8 <boot_data>) at /home/test/zephyrproject/bootloader/mcuboot/boot/bootutil/src/loader.c:1974
+halted: PC: 0x08000c1a
+halted: PC: 0x08000c1c
+halted: PC: 0x08000c1e
+halted: PC: 0x0800439c
+halted: PC: 0x08000c24
+halted: PC: 0x08000c6c
+context_boot_go (rsp=0x2000591c <z_main_stack+10148>, state=0x20000df8 <boot_data>) at /home/test/zephyrproject/bootloader/mcuboot/boot/bootutil/src/loader.c:2290
+boot_prepare_image_for_update (bs=0x200058e0 <z_main_stack+10088>, state=0x20000df8 <boot_data>) at /home/test/zephyrproject/bootloader/mcuboot/boot/bootutil/src/loader.c:1996
+halted: PC: 0x08000c6e
+halted: PC: 0x08001050
+boot_slots_compatible (state=state@entry=0x20000df8 <boot_data>) at /home/test/zephyrproject/bootloader/mcuboot/boot/bootutil/src/bootutil_priv.h:501
+halted: PC: 0x08001052
+halted: PC: 0x08001054
+halted: PC: 0x08001056
+halted: PC: 0x08001058
+halted: PC: 0x0800105a
+halted: PC: 0x0800106e
+halted: PC: 0x08001070
+halted: PC: 0x080010a6
+halted: PC: 0x080010a8
+halted: PC: 0x080010aa
+halted: PC: 0x08001094
+halted: PC: 0x08001096
+halted: PC: 0x08001078
+halted: PC: 0x0800107a
+halted: PC: 0x0800107e
+halted: PC: 0x08001080
+halted: PC: 0x08001082
+halted: PC: 0x08001086
+halted: PC: 0x08001088
+halted: PC: 0x0800108a
+halted: PC: 0x08001092
+halted: PC: 0x08001094
+halted: PC: 0x08001096
+halted: PC: 0x08001078
+halted: PC: 0x0800107a
+halted: PC: 0x0800107e
+halted: PC: 0x08001080
+halted: PC: 0x08001082
+halted: PC: 0x08001086
+halted: PC: 0x08001088
+halted: PC: 0x0800108a
+halted: PC: 0x08001092
+halted: PC: 0x08001094
+halted: PC: 0x08001096
+halted: PC: 0x08001078
+halted: PC: 0x0800107a
+halted: PC: 0x0800107e
+halted: PC: 0x08001080
+halted: PC: 0x08001082
+halted: PC: 0x08001086
+halted: PC: 0x08001088
+halted: PC: 0x0800108a
+halted: PC: 0x08001092
+halted: PC: 0x08001094
+halted: PC: 0x08001096
+halted: PC: 0x08001098
+halted: PC: 0x0800109a
+halted: PC: 0x080045ee
+halted: PC: 0x080010ac
+halted: PC: 0x080010ae
+halted: PC: 0x080010bc
+halted: PC: 0x080010be
+halted: PC: 0x0800106c
+halted: PC: 0x08000c72
+halted: PC: 0x08000c74
+halted: PC: 0x08000c76
+boot_prepare_image_for_update (bs=0x200058e0 <z_main_stack+10088>, state=0x20000df8 <boot_data>) at /home/test/zephyrproject/bootloader/mcuboot/boot/bootutil/src/loader.c:1997
+halted: PC: 0x08000c78
+halted: PC: 0x080043c8
+halted: PC: 0x08000c7e
+halted: PC: 0x08000c80
+halted: PC: 0x08004524
+halted: PC: 0x08000c8e
+halted: PC: 0x08000c90
+halted: PC: 0x080043da
+halted: PC: 0x08000c98
+halted: PC: 0x08000c9a
+halted: PC: 0x08000c9c
+halted: PC: 0x08000c9e
+halted: PC: 0x0800439c
+halted: PC: 0x08000ca4
+halted: PC: 0x08000ca6
+halted: PC: 0x08000c26
+/home/test/.gdbinit:21: Error in sourced command file:
+ssvesc.elf: No such file or directory.
+Reading symbols from /home/test/zephyrproject/fse_pb_bootloader/bootloader/build/zephyr/zephyr.elf...
+Remote debugging using :3333
+z_arm_reset () at /home/test/zephyrproject/zephyr/arch/arm/core/cortex_m/reset.S:147
+Loading section rom_start, size 0x188 lma 0x8000000
+Loading section text, size 0x602c lma 0x8000188
+Loading section .ARM.exidx, size 0x8 lma 0x80061b4
+Loading section initlevel, size 0x38 lma 0x80061bc
+Loading section device_area, size 0x60 lma 0x80061f4
+Loading section sw_isr_table, size 0x290 lma 0x8006254
+Loading section flash_driver_api_area, size 0x18 lma 0x80064e4
+Loading section clock_control_driver_api_area, size 0x1c lma 0x80064fc
+Loading section log_const_area, size 0x8 lma 0x8006518
+Loading section rodata, size 0x968 lma 0x8006520
+Loading section datas, size 0x64 lma 0x8006e88
+Loading section device_states, size 0x8 lma 0x8006eec
+Loading section .last_section, size 0x4 lma 0x8006ef4
+Start address 0x0800196c, load size 28408
+Transfer rate: 20 KB/sec, 2029 bytes/write.
+Breakpoint 1 at 0x800045c: file /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c, line 510.
+Note: automatically using hardware breakpoints for read-only addresses.
+Continuing.
+
+Breakpoint 1, main () at /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c:510
+halted: PC: 0x0800045e
+halted: PC: 0x08000460
+halted: PC: 0x08000462
+halted: PC: 0x08000464
+halted: PC: 0x0800462a
+halted: PC: 0x08000564
+halted: PC: 0x0800046e
+halted: PC: 0x08000e50
+halted: PC: 0x08000474
+halted: PC: 0x08000476
+halted: PC: 0x08000478
+halted: PC: 0x08000484
+halted: PC: 0x08000486
+halted: PC: 0x08000488
+halted: PC: 0x0800048a
+halted: PC: 0x0800462a
+Continuing.
+
+Program received signal SIGINT, Interrupt.
+main () at /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c:683
+/home/test/.gdbinit:21: Error in sourced command file:
+ssvesc.elf: No such file or directory.
+Reading symbols from /home/test/zephyrproject/fse_pb_bootloader/bootloader/build/zephyr/zephyr.elf...
+Remote debugging using :3333
+z_arm_reset () at /home/test/zephyrproject/zephyr/arch/arm/core/cortex_m/reset.S:147
+Loading section rom_start, size 0x188 lma 0x8000000
+Loading section text, size 0x602c lma 0x8000188
+Loading section .ARM.exidx, size 0x8 lma 0x80061b4
+Loading section initlevel, size 0x38 lma 0x80061bc
+Loading section device_area, size 0x60 lma 0x80061f4
+Loading section sw_isr_table, size 0x290 lma 0x8006254
+Loading section flash_driver_api_area, size 0x18 lma 0x80064e4
+Loading section clock_control_driver_api_area, size 0x1c lma 0x80064fc
+Loading section log_const_area, size 0x8 lma 0x8006518
+Loading section rodata, size 0x968 lma 0x8006520
+Loading section datas, size 0x64 lma 0x8006e88
+Loading section device_states, size 0x8 lma 0x8006eec
+Loading section .last_section, size 0x4 lma 0x8006ef4
+Start address 0x0800196c, load size 28408
+Transfer rate: 20 KB/sec, 2029 bytes/write.
+Continuing.
+
+Program received signal SIGINT, Interrupt.
+main () at /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c:683
+/home/test/.gdbinit:21: Error in sourced command file:
+ssvesc.elf: No such file or directory.
+Reading symbols from /home/test/zephyrproject/fse_pb_bootloader/bootloader/build/zephyr/zephyr.elf...
+Remote debugging using :3333
+z_arm_reset () at /home/test/zephyrproject/zephyr/arch/arm/core/cortex_m/reset.S:147
+Loading section rom_start, size 0x188 lma 0x8000000
+Loading section text, size 0x602c lma 0x8000188
+Loading section .ARM.exidx, size 0x8 lma 0x80061b4
+Loading section initlevel, size 0x38 lma 0x80061bc
+Loading section device_area, size 0x60 lma 0x80061f4
+Loading section sw_isr_table, size 0x290 lma 0x8006254
+Loading section flash_driver_api_area, size 0x18 lma 0x80064e4
+Loading section clock_control_driver_api_area, size 0x1c lma 0x80064fc
+Loading section log_const_area, size 0x8 lma 0x8006518
+Loading section rodata, size 0x968 lma 0x8006520
+Loading section datas, size 0x64 lma 0x8006e88
+Loading section device_states, size 0x8 lma 0x8006eec
+Loading section .last_section, size 0x4 lma 0x8006ef4
+Start address 0x0800196c, load size 28408
+Transfer rate: 20 KB/sec, 2029 bytes/write.
+Breakpoint 1 at 0x800045c: file /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c, line 510.
+Note: automatically using hardware breakpoints for read-only addresses.
+Continuing.
+
+Breakpoint 1, main () at /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c:510
+halted: PC: 0x0800045e
+halted: PC: 0x08000460
+halted: PC: 0x08000462
+halted: PC: 0x08000464
+halted: PC: 0x0800462a
+halted: PC: 0x08000564
+halted: PC: 0x0800046e
+halted: PC: 0x08000e50
+halted: PC: 0x08000474
+halted: PC: 0x08000476
+halted: PC: 0x08000478
+halted: PC: 0x08000484
+halted: PC: 0x08000486
+halted: PC: 0x08000488
+halted: PC: 0x0800048a
+halted: PC: 0x0800462a
+Undefined command: "nn".  Try "help".
+halted: PC: 0x08000490
+halted: PC: 0x08000492
+halted: PC: 0x08000494
+halted: PC: 0x08000496
+halted: PC: 0x08000498
+halted: PC: 0x0800049a
+halted: PC: 0x0800049c
+halted: PC: 0x0800462a
+halted: PC: 0x080004a2
+halted: PC: 0x080004a4
+halted: PC: 0x0800462a
+do_boot (rsp=0x2000591c <z_main_stack+10148>) at /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c:171
+halted: PC: 0x080004ac
+halted: PC: 0x080004ae
+halted: PC: 0x0800051c
+halted: PC: 0x080004b4
+halted: PC: 0x080004ba
+$1 = (struct arm_vector_table *) 0x0
+$2 = {msp = 0x20005978, reset = 0x800196d}
+halted: PC: 0x080004bc
+halted: PC: 0x080004be
+halted: PC: 0x080004c0
+halted: PC: 0x080004c2
+halted: PC: 0x080004c4
+halted: PC: 0x080004c6
+halted: PC: 0x080004c8
+halted: PC: 0x080004ca
+halted: PC: 0x08004cee
+halted: PC: 0x08001464
+halted: PC: 0x080014b8
+halted: PC: 0x080004d8
+halted: PC: 0x080004da
+halted: PC: 0x080004de
+halted: PC: 0x080004e2
+__set_CONTROL (control=0x0) at /home/test/zephyrproject/modules/hal/cmsis_6/CMSIS/Core/Include/m-profile/cmsis_gcc_m.h:164
+halted: PC: 0x080004e6
+do_boot (rsp=0x2002000c) at /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c:238
+halted: PC: 0x080004ea
+$3 = 0x8026e09
+Continuing.
+
+Program received signal SIGINT, Interrupt.
+main () at /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c:683
+/home/test/.gdbinit:21: Error in sourced command file:
+ssvesc.elf: No such file or directory.
+Reading symbols from /home/test/zephyrproject/fse_pb_bootloader/bootloader/build/zephyr/zephyr.elf...
+Remote debugging using :3333
+z_arm_reset () at /home/test/zephyrproject/zephyr/arch/arm/core/cortex_m/reset.S:147
+Loading section rom_start, size 0x188 lma 0x8000000
+Loading section text, size 0x602c lma 0x8000188
+Loading section .ARM.exidx, size 0x8 lma 0x80061b4
+Loading section initlevel, size 0x38 lma 0x80061bc
+Loading section device_area, size 0x60 lma 0x80061f4
+Loading section sw_isr_table, size 0x290 lma 0x8006254
+Loading section flash_driver_api_area, size 0x18 lma 0x80064e4
+Loading section clock_control_driver_api_area, size 0x1c lma 0x80064fc
+Loading section log_const_area, size 0x8 lma 0x8006518
+Loading section rodata, size 0x968 lma 0x8006520
+Loading section datas, size 0x64 lma 0x8006e88
+Loading section device_states, size 0x8 lma 0x8006eec
+Loading section .last_section, size 0x4 lma 0x8006ef4
+Start address 0x0800196c, load size 28408
+Transfer rate: 20 KB/sec, 2029 bytes/write.
+Breakpoint 1 at 0x800045c: file /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c, line 510.
+Note: automatically using hardware breakpoints for read-only addresses.
+Continuing.
+
+Breakpoint 1, main () at /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c:510
+Continuing.
+halted: PC: 0x0800045e
+
+Program received signal SIGINT, Interrupt.
+arch_system_halt (reason=0x0) at /home/test/zephyrproject/zephyr/kernel/fatal.c:30
+#0  arch_system_halt (reason=0x0) at /home/test/zephyrproject/zephyr/kernel/fatal.c:30
+#1  0x08005f0c in k_sys_fatal_error_handler (reason=<optimized out>, esf=<optimized out>) at /home/test/zephyrproject/zephyr/kernel/fatal.c:44
+#2  0x08003148 in z_fatal_error (reason=<optimized out>, esf=<optimized out>) at /home/test/zephyrproject/zephyr/kernel/fatal.c:119
+#3  0x08001a40 in z_arm_svc () at /home/test/zephyrproject/zephyr/arch/arm/core/cortex_m/swap_helper.S:474
+Backtrace stopped: previous frame identical to this frame (corrupt stack?)
+/home/test/.gdbinit:21: Error in sourced command file:
+ssvesc.elf: No such file or directory.
+Reading symbols from /home/test/zephyrproject/fse_pb_bootloader/bootloader/build/zephyr/zephyr.elf...
+Remote debugging using :3333
+z_arm_reset () at /home/test/zephyrproject/zephyr/arch/arm/core/cortex_m/reset.S:147
+Loading section rom_start, size 0x188 lma 0x8000000
+Loading section text, size 0x602c lma 0x8000188
+Loading section .ARM.exidx, size 0x8 lma 0x80061b4
+Loading section initlevel, size 0x38 lma 0x80061bc
+Loading section device_area, size 0x60 lma 0x80061f4
+Loading section sw_isr_table, size 0x290 lma 0x8006254
+Loading section flash_driver_api_area, size 0x18 lma 0x80064e4
+Loading section clock_control_driver_api_area, size 0x1c lma 0x80064fc
+Loading section log_const_area, size 0x8 lma 0x8006518
+Loading section rodata, size 0x968 lma 0x8006520
+Loading section datas, size 0x64 lma 0x8006e88
+Loading section device_states, size 0x8 lma 0x8006eec
+Loading section .last_section, size 0x4 lma 0x8006ef4
+Start address 0x0800196c, load size 28408
+Transfer rate: 20 KB/sec, 2029 bytes/write.
+Breakpoint 1 at 0x800045c: file /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c, line 510.
+Note: automatically using hardware breakpoints for read-only addresses.
+Continuing.
+
+Breakpoint 1, main () at /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c:510
+halted: PC: 0x0800045e
+halted: PC: 0x08000460
+halted: PC: 0x08000462
+halted: PC: 0x08000464
+halted: PC: 0x0800462a
+halted: PC: 0x08000564
+halted: PC: 0x0800046e
+halted: PC: 0x08000e50
+halted: PC: 0x08000474
+halted: PC: 0x08000476
+halted: PC: 0x08000478
+halted: PC: 0x08000484
+halted: PC: 0x08000486
+halted: PC: 0x08000488
+halted: PC: 0x0800048a
+halted: PC: 0x0800462a
+halted: PC: 0x08000490
+halted: PC: 0x08000492
+halted: PC: 0x08000494
+halted: PC: 0x08000496
+halted: PC: 0x08000498
+halted: PC: 0x0800049a
+halted: PC: 0x0800049c
+halted: PC: 0x0800462a
+halted: PC: 0x080004a2
+halted: PC: 0x080004a4
+halted: PC: 0x0800462a
+do_boot (rsp=0x2000591c <z_main_stack+10148>) at /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c:171
+halted: PC: 0x080004ac
+halted: PC: 0x080004ae
+halted: PC: 0x0800051c
+halted: PC: 0x080004b4
+halted: PC: 0x080004ba
+halted: PC: 0x080004bc
+halted: PC: 0x080004be
+halted: PC: 0x080004c0
+halted: PC: 0x080004c2
+halted: PC: 0x080004c4
+halted: PC: 0x080004c6
+halted: PC: 0x080004c8
+halted: PC: 0x080004ca
+Undefined command: "".  Try "help".
+$1 = {msp = 0x20020000, reset = 0x8027009}
+halted: PC: 0x08004cee
+halted: PC: 0x08001464
+halted: PC: 0x080014b8
+halted: PC: 0x080004d8
+halted: PC: 0x080004da
+halted: PC: 0x080004de
+halted: PC: 0x080004e2
+__set_CONTROL (control=0x0) at /home/test/zephyrproject/modules/hal/cmsis_6/CMSIS/Core/Include/m-profile/cmsis_gcc_m.h:164
+halted: PC: 0x080004e6
+do_boot (rsp=0x2002000c) at /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c:238
+halted: PC: 0x080004ea
+halted: PC: 0x080004ec
+halted: PC: 0x080004ee
+halted: PC: 0x08027008
+
+Program received signal SIGINT, Interrupt.
+arch_system_halt (reason=0x0) at /home/test/zephyrproject/zephyr/kernel/fatal.c:30
+#0  arch_system_halt (reason=0x0) at /home/test/zephyrproject/zephyr/kernel/fatal.c:30
+#1  0x08005f0c in k_sys_fatal_error_handler (reason=<optimized out>, esf=<optimized out>) at /home/test/zephyrproject/zephyr/kernel/fatal.c:44
+#2  0x08003148 in z_fatal_error (reason=<optimized out>, esf=<optimized out>) at /home/test/zephyrproject/zephyr/kernel/fatal.c:119
+#3  0x08001a40 in z_arm_svc () at /home/test/zephyrproject/zephyr/arch/arm/core/cortex_m/swap_helper.S:474
+Backtrace stopped: previous frame identical to this frame (corrupt stack?)
+/home/test/.gdbinit:21: Error in sourced command file:
+ssvesc.elf: No such file or directory.
+Reading symbols from /home/test/zephyrproject/fse_pb_bootloader/bootloader/build/zephyr/zephyr.elf...
+Remote debugging using :3333
+z_arm_reset () at /home/test/zephyrproject/zephyr/arch/arm/core/cortex_m/reset.S:147
+Loading section rom_start, size 0x188 lma 0x8000000
+Loading section text, size 0x602c lma 0x8000188
+Loading section .ARM.exidx, size 0x8 lma 0x80061b4
+Loading section initlevel, size 0x38 lma 0x80061bc
+Loading section device_area, size 0x60 lma 0x80061f4
+Loading section sw_isr_table, size 0x290 lma 0x8006254
+Loading section flash_driver_api_area, size 0x18 lma 0x80064e4
+Loading section clock_control_driver_api_area, size 0x1c lma 0x80064fc
+Loading section log_const_area, size 0x8 lma 0x8006518
+Loading section rodata, size 0x968 lma 0x8006520
+Loading section datas, size 0x64 lma 0x8006e88
+Loading section device_states, size 0x8 lma 0x8006eec
+Loading section .last_section, size 0x4 lma 0x8006ef4
+Start address 0x0800196c, load size 28408
+Transfer rate: 20 KB/sec, 2029 bytes/write.
+Breakpoint 1 at 0x800045c: file /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c, line 510.
+Note: automatically using hardware breakpoints for read-only addresses.
+Continuing.
+
+Breakpoint 1, main () at /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c:510
+0x8020200:	0x20020000	0x8027009	0x8027005	0x8027003
+0x8020210:	0x8027003	0x8027003	0x8027003	0x0
+0x8020220:	0x0	0x0	0x0	0x8021f6d
+0x8020230:	0x8027005	0x0	0x8022095	0x80220f9
+0x8020240:	0x8027003	0x8027003	0x8027003	0x8027003
+0x8020250:	0x8027003	0x8027003	0x802415d	0x8024175
+0x8020260:	0x802418d	0x80241a5	0x80241bd	0x8027003
+0x8020270:	0x8027003	0x8027003	0x8027003	0x8027003
+0x8020280:	0x8027003	0x8027003	0x802218d	0x8027003
+0x8020290:	0x80229f1	0x8027003	0x8027003	0x80241d5
+0x80202a0:	0x8027003	0x8027003	0x8027003	0x8023be9
+0x80202b0:	0x8023bd5	0x8027003	0x8027003	0x8027003
+0x80202c0:	0x8027003	0x8027003	0x8027003	0x8027003
+0x80202d0:	0x8027003	0x8027003	0x8027003	0x8027003
+0x80202e0:	0x8024285	0x8027003	0x8027003	0x8027003
+0x80202f0:	0x8027003	0x8027003	0x8027003	0x8027003
+0x8020300:	0x8027003	0x8027003	0x8027003	0x8027003
+0x8020310:	0x8027003	0x8027003	0x8027003	0x8027003
+0x8020320:	0x8027003	0x8027003	0x8027003	0x8027003
+0x8020330:	0x8027003	0x8027003	0x8027003	0x8027003
+0x8020340:	0x8027003	0x80229ff	0x8027003	0x8027003
+0x8020350:	0x8027003	0x8027003	0x8027003	0x8027003
+0x8020360:	0x8027003	0x8027003	0x8027003	0x8027003
+0x8020370:	0x8027003	0x8027003	0x8027003	0x8027003
+0x8020380:	0x8027003	0x8027003	0x8027003	0x8027003
+0x8020200:	0x20020000	0x8027009	0x8027005	0x8027003
+0x8020210:	0x8027003	0x8027003	0x8027003	0x0
+0x8020220:	0x0	0x0	0x0	0x8021f6d
+0x8020230:	0x8027005	0x0	0x8022095	0x80220f9
+0x8020240:	0x8027003	0x8027003	0x8027003	0x8027003
+halted: PC: 0x0800045e
+halted: PC: 0x08000460
+halted: PC: 0x08000462
+halted: PC: 0x08000464
+halted: PC: 0x0800462a
+halted: PC: 0x08000564
+halted: PC: 0x0800046e
+halted: PC: 0x08000e50
+halted: PC: 0x08000474
+halted: PC: 0x08000476
+halted: PC: 0x08000478
+halted: PC: 0x08000484
+halted: PC: 0x08000486
+halted: PC: 0x08000488
+halted: PC: 0x0800048a
+halted: PC: 0x0800462a
+halted: PC: 0x08000490
+halted: PC: 0x08000492
+halted: PC: 0x08000494
+halted: PC: 0x08000496
+halted: PC: 0x08000498
+halted: PC: 0x0800049a
+halted: PC: 0x0800049c
+halted: PC: 0x0800462a
+halted: PC: 0x080004a2
+halted: PC: 0x080004a4
+halted: PC: 0x0800462a
+do_boot (rsp=0x2000591c <z_main_stack+10148>) at /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c:171
+halted: PC: 0x080004ac
+halted: PC: 0x080004ae
+halted: PC: 0x0800051c
+halted: PC: 0x080004b4
+halted: PC: 0x080004ba
+halted: PC: 0x080004bc
+halted: PC: 0x080004be
+halted: PC: 0x080004c0
+halted: PC: 0x080004c2
+halted: PC: 0x080004c4
+halted: PC: 0x080004c6
+halted: PC: 0x080004c8
+halted: PC: 0x080004ca
+halted: PC: 0x08004cee
+Undefined command: "".  Try "help".
+halted: PC: 0x08001464
+halted: PC: 0x080014b8
+halted: PC: 0x080004d8
+halted: PC: 0x080004da
+halted: PC: 0x080004de
+halted: PC: 0x080004e2
+__set_CONTROL (control=0x0) at /home/test/zephyrproject/modules/hal/cmsis_6/CMSIS/Core/Include/m-profile/cmsis_gcc_m.h:164
+halted: PC: 0x080004e6
+do_boot (rsp=0x2002000c) at /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c:238
+halted: PC: 0x080004ea
+$1 = {msp = 0x20020000, reset = 0x8027009}
+0xe000ed08:	0x08000000
+/home/test/.gdbinit:21: Error in sourced command file:
+ssvesc.elf: No such file or directory.
+Reading symbols from /home/test/zephyrproject/fse_pb_bootloader/bootloader/build/zephyr/zephyr.elf...
+Remote debugging using :3333
+z_arm_reset () at /home/test/zephyrproject/zephyr/arch/arm/core/cortex_m/reset.S:147
+Loading section rom_start, size 0x188 lma 0x8000000
+Loading section text, size 0x602c lma 0x8000188
+Loading section .ARM.exidx, size 0x8 lma 0x80061b4
+Loading section initlevel, size 0x38 lma 0x80061bc
+Loading section device_area, size 0x60 lma 0x80061f4
+Loading section sw_isr_table, size 0x290 lma 0x8006254
+Loading section flash_driver_api_area, size 0x18 lma 0x80064e4
+Loading section clock_control_driver_api_area, size 0x1c lma 0x80064fc
+Loading section log_const_area, size 0x8 lma 0x8006518
+Loading section rodata, size 0x968 lma 0x8006520
+Loading section datas, size 0x64 lma 0x8006e88
+Loading section device_states, size 0x8 lma 0x8006eec
+Loading section .last_section, size 0x4 lma 0x8006ef4
+Start address 0x0800196c, load size 28408
+Transfer rate: 20 KB/sec, 2029 bytes/write.
+Breakpoint 1 at 0x800045c: file /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c, line 510.
+Note: automatically using hardware breakpoints for read-only addresses.
+Continuing.
+
+Breakpoint 1, main () at /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c:510
+halted: PC: 0x0800045e
+halted: PC: 0x08000460
+halted: PC: 0x08000462
+halted: PC: 0x08000464
+halted: PC: 0x0800462a
+halted: PC: 0x08000564
+halted: PC: 0x0800046e
+halted: PC: 0x08000e50
+halted: PC: 0x08000474
+halted: PC: 0x08000476
+halted: PC: 0x08000478
+halted: PC: 0x08000484
+$1 = 0x20000
+halted: PC: 0x08000486
+halted: PC: 0x08000488
+halted: PC: 0x0800048a
+halted: PC: 0x0800462a
+halted: PC: 0x08000490
+halted: PC: 0x08000492
+halted: PC: 0x08000494
+halted: PC: 0x08000496
+halted: PC: 0x08000498
+halted: PC: 0x0800049a
+halted: PC: 0x0800049c
+halted: PC: 0x0800462a
+halted: PC: 0x080004a2
+halted: PC: 0x080004a4
+halted: PC: 0x0800462a
+do_boot (rsp=0x2000591c <z_main_stack+10148>) at /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c:171
+halted: PC: 0x080004ac
+halted: PC: 0x080004ae
+halted: PC: 0x0800051c
+halted: PC: 0x080004b4
+halted: PC: 0x080004ba
+halted: PC: 0x080004bc
+halted: PC: 0x080004be
+halted: PC: 0x080004c0
+halted: PC: 0x080004c2
+halted: PC: 0x080004c4
+halted: PC: 0x080004c6
+halted: PC: 0x080004c8
+halted: PC: 0x080004ca
+0xe000ed08:	0x08000000
+/home/test/.gdbinit:21: Error in sourced command file:
+ssvesc.elf: No such file or directory.
+Reading symbols from /home/test/zephyrproject/fse_pb_bootloader/bootloader/build/zephyr/zephyr.elf...
+Remote debugging using :3333
+z_arm_reset () at /home/test/zephyrproject/zephyr/arch/arm/core/cortex_m/reset.S:147
+Loading section rom_start, size 0x188 lma 0x8000000
+Loading section text, size 0x602c lma 0x8000188
+Loading section .ARM.exidx, size 0x8 lma 0x80061b4
+Loading section initlevel, size 0x38 lma 0x80061bc
+Loading section device_area, size 0x60 lma 0x80061f4
+Loading section sw_isr_table, size 0x290 lma 0x8006254
+Loading section flash_driver_api_area, size 0x18 lma 0x80064e4
+Loading section clock_control_driver_api_area, size 0x1c lma 0x80064fc
+Loading section log_const_area, size 0x8 lma 0x8006518
+Loading section rodata, size 0x968 lma 0x8006520
+Loading section datas, size 0x64 lma 0x8006e88
+Loading section device_states, size 0x8 lma 0x8006eec
+Loading section .last_section, size 0x4 lma 0x8006ef4
+Start address 0x0800196c, load size 28408
+Transfer rate: 20 KB/sec, 2029 bytes/write.
+Breakpoint 1 at 0x800045c: file /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c, line 510.
+Note: automatically using hardware breakpoints for read-only addresses.
+Continuing.
+
+Breakpoint 1, main () at /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c:510
+halted: PC: 0x0800045e
+halted: PC: 0x08000460
+halted: PC: 0x08000462
+halted: PC: 0x08000464
+halted: PC: 0x0800462a
+halted: PC: 0x08000564
+halted: PC: 0x0800046e
+halted: PC: 0x08000e50
+halted: PC: 0x08000474
+halted: PC: 0x08000476
+halted: PC: 0x08000478
+halted: PC: 0x08000484
+halted: PC: 0x08000486
+halted: PC: 0x08000488
+halted: PC: 0x0800048a
+halted: PC: 0x0800462a
+halted: PC: 0x08000490
+halted: PC: 0x08000492
+halted: PC: 0x08000494
+halted: PC: 0x08000496
+halted: PC: 0x08000498
+halted: PC: 0x0800049a
+halted: PC: 0x0800049c
+halted: PC: 0x0800462a
+halted: PC: 0x080004a2
+halted: PC: 0x080004a4
+halted: PC: 0x0800462a
+do_boot (rsp=0x2000591c <z_main_stack+10148>) at /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c:171
+halted: PC: 0x080004ac
+halted: PC: 0x080004ae
+halted: PC: 0x0800051c
+halted: PC: 0x080004b4
+halted: PC: 0x080004ba
+halted: PC: 0x080004bc
+halted: PC: 0x080004be
+halted: PC: 0x080004c0
+halted: PC: 0x080004c2
+halted: PC: 0x080004c4
+halted: PC: 0x080004c6
+halted: PC: 0x080004c8
+halted: PC: 0x080004ca
+0xe000ed08:	0x08000000
+Continuing.
+
+Program received signal SIGINT, Interrupt.
+0x08021f6a in ?? ()
+Continuing.
+
+Program received signal SIGINT, Interrupt.
+0x08021f6c in ?? ()
+Continuing.
+
+Program received signal SIGINT, Interrupt.
+0x08021f68 in ?? ()
+0xe000ed08:	0x08020200
+Continuing.
+
+Program received signal SIGINT, Interrupt.
+0x08021f6a in ?? ()
+$1 = (void (*)()) 0x8021f6a
+Cannot find bounds of current function
+Continuing.
+
+Program received signal SIGINT, Interrupt.
+0x08021f6a in ?? ()
+$2 = (void (*)()) 0x8021f6a
+/home/test/.gdbinit:21: Error in sourced command file:
+ssvesc.elf: No such file or directory.
+Reading symbols from /home/test/zephyrproject/fse_pb_bootloader/bootloader/build/zephyr/zephyr.elf...
+Remote debugging using :3333
+z_arm_reset () at /home/test/zephyrproject/zephyr/arch/arm/core/cortex_m/reset.S:147
+Loading section rom_start, size 0x188 lma 0x8000000
+Loading section text, size 0x602c lma 0x8000188
+Loading section .ARM.exidx, size 0x8 lma 0x80061b4
+Loading section initlevel, size 0x38 lma 0x80061bc
+Loading section device_area, size 0x60 lma 0x80061f4
+Loading section sw_isr_table, size 0x290 lma 0x8006254
+Loading section flash_driver_api_area, size 0x18 lma 0x80064e4
+Loading section clock_control_driver_api_area, size 0x1c lma 0x80064fc
+Loading section log_const_area, size 0x8 lma 0x8006518
+Loading section rodata, size 0x968 lma 0x8006520
+Loading section datas, size 0x64 lma 0x8006e88
+Loading section device_states, size 0x8 lma 0x8006eec
+Loading section .last_section, size 0x4 lma 0x8006ef4
+Start address 0x0800196c, load size 28408
+Transfer rate: 20 KB/sec, 2029 bytes/write.
+Continuing.
+
+Program received signal SIGINT, Interrupt.
+0x08021f68 in ?? ()
+/home/test/.gdbinit:21: Error in sourced command file:
+ssvesc.elf: No such file or directory.
+Reading symbols from /home/test/zephyrproject/fse_pb_bootloader/bootloader/build/zephyr/zephyr.elf...
+Remote debugging using :3333
+z_arm_reset () at /home/test/zephyrproject/zephyr/arch/arm/core/cortex_m/reset.S:147
+Loading section rom_start, size 0x188 lma 0x8000000
+Loading section text, size 0x602c lma 0x8000188
+Loading section .ARM.exidx, size 0x8 lma 0x80061b4
+Loading section initlevel, size 0x38 lma 0x80061bc
+Loading section device_area, size 0x60 lma 0x80061f4
+Loading section sw_isr_table, size 0x290 lma 0x8006254
+Loading section flash_driver_api_area, size 0x18 lma 0x80064e4
+Loading section clock_control_driver_api_area, size 0x1c lma 0x80064fc
+Loading section log_const_area, size 0x8 lma 0x8006518
+Loading section rodata, size 0x968 lma 0x8006520
+Loading section datas, size 0x64 lma 0x8006e88
+Loading section device_states, size 0x8 lma 0x8006eec
+Loading section .last_section, size 0x4 lma 0x8006ef4
+Start address 0x0800196c, load size 28408
+Transfer rate: 20 KB/sec, 2029 bytes/write.
+/home/test/.gdbinit:21: Error in sourced command file:
+ssvesc.elf: No such file or directory.
+Reading symbols from /home/test/zephyrproject/fse_pb_bootloader/bootloader/build/zephyr/zephyr.elf...
+Remote debugging using :3333
+z_arm_reset () at /home/test/zephyrproject/zephyr/arch/arm/core/cortex_m/reset.S:147
+Loading section rom_start, size 0x188 lma 0x8000000
+Loading section text, size 0x602c lma 0x8000188
+Loading section .ARM.exidx, size 0x8 lma 0x80061b4
+Loading section initlevel, size 0x38 lma 0x80061bc
+Loading section device_area, size 0x60 lma 0x80061f4
+Loading section sw_isr_table, size 0x290 lma 0x8006254
+Loading section flash_driver_api_area, size 0x18 lma 0x80064e4
+Loading section clock_control_driver_api_area, size 0x1c lma 0x80064fc
+Loading section log_const_area, size 0x8 lma 0x8006518
+Loading section rodata, size 0x968 lma 0x8006520
+Loading section datas, size 0x64 lma 0x8006e88
+Loading section device_states, size 0x8 lma 0x8006eec
+Loading section .last_section, size 0x4 lma 0x8006ef4
+Start address 0x0800196c, load size 28408
+Transfer rate: 20 KB/sec, 2029 bytes/write.
+Breakpoint 1 at 0x800045c: file /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c, line 510.
+Note: automatically using hardware breakpoints for read-only addresses.
+Continuing.
+
+Breakpoint 1, main () at /home/test/zephyrproject/bootloader/mcuboot/boot/zephyr/main.c:510
+halted: PC: 0x0800045e
+halted: PC: 0x08000460
+halted: PC: 0x08000462
+halted: PC: 0x08000464
+halted: PC: 0x0800462a
+halted: PC: 0x08000564
+halted: PC: 0x0800046e
+halted: PC: 0x08000e50
+halted: PC: 0x08000474
+halted: PC: 0x08000476
+halted: PC: 0x08000478
+halted: PC: 0x08000484
+halted: PC: 0x08000486
+halted: PC: 0x08000488
+halted: PC: 0x0800048a
+halted: PC: 0x0800462a
+halted: PC: 0x08000490
+halted: PC: 0x08000492
+halted: PC: 0x08000494
+halted: PC: 0x08000496
+halted: PC: 0x08000498
+halted: PC: 0x0800049a
+halted: PC: 0x0800049c
+halted: PC: 0x0800462a
+Continuing.
+
+Program received signal SIGINT, Interrupt.
+0x0802133c in ?? ()
