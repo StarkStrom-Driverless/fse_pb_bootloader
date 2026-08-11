@@ -11,5 +11,6 @@
 
 name: fse_pb_bootloader
 
-settings:
-  board_root: .
+build:
+  settings:
+    board_root: .
