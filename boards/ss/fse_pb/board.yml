@@ -1,5 +1,6 @@
 board:
   name: fse_pb
+  full_name: StarkStrom ProcessorBoard
   vendor: ss
   socs:
     - name: stm32f405xx

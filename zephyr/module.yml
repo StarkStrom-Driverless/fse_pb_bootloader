@@ -1,0 +1,15 @@
+# Makes this repository a Zephyr module.
+#
+# The only thing it contributes is the board root: Zephyr then finds
+# boards/ss/fse_pb without anything being copied into the Zephyr tree.
+#
+# There is deliberately no `build:` section — this module provides no CMake
+# or Kconfig of its own, only the board definition. The bootloader under
+# bootloader/ stays a standalone application and is built separately.
+#
+# Consumed by the west manifest in fse_dcu_2612.
+
+name: fse_pb_bootloader
+
+settings:
+  board_root: .

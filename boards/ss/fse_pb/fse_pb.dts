@@ -12,26 +12,57 @@
 	model = "FSE_PB";
 	compatible = "st,stm32f405rg";
 
+	aliases {
+        led0 = &led_blue_0;
+     };
+
 	chosen {
 		zephyr,console = &usart1;
 		zephyr,shell-uart = &usart1;
 		zephyr,sram = &sram0;
 		zephyr,flash = &flash0;
+		zephyr,canbus = &can1;
+	};
+
+	leds {
+		compatible = "gpio-leds";
+		led_blue_0: led_0 {
+			gpios = <&gpioc 4 GPIO_ACTIVE_LOW>;
+			label = "LED USER 1";
+		};
+		led_blue_1: led_1 {
+			gpios = <&gpioc 5 GPIO_ACTIVE_LOW>;
+			label = "LED USER 2";
+		};
+	};
+
+	can_phy0: can_phy0 {
+		compatible = "can-transceiver-gpio";
+		standby-gpios = <&gpiob 7 GPIO_ACTIVE_LOW>;
+		max-bitrate = <1000000>;
+		#phy-cells = <0>;
+	};
+
+	can_phy1: can_phy1 {
+		compatible = "can-transceiver-gpio";
+		standby-gpios = <&gpiob 4 GPIO_ACTIVE_LOW>;
+		max-bitrate = <1000000>;
+		#phy-cells = <0>;
 	};
 };
 
 &clk_hse {
-	clock-frequency = <DT_FREQ_M(8)>;
-	status = "okay";
+    clock-frequency = <DT_FREQ_M(12)>;
+    status = "okay";
 };
 
 &pll {
-	div-m = <16>;
-	mul-n = <336>;
-	div-p = <2>;
-	div-q = <7>;
-	clocks = <&clk_hse>;
-	status = "okay";
+    div-m = <12>;   // 12 MHz / 12 = 1 MHz ✓
+    mul-n = <336>;  // × 336 = 336 MHz VCO ✓
+    div-p = <2>;    // ÷ 2 = 168 MHz SYSCLK ✓
+    div-q = <7>;    // 336 / 7 = 48 MHz USB ✓
+    clocks = <&clk_hse>;
+    status = "okay";
 };
 
 &rcc {
@@ -47,6 +78,48 @@
 	pinctrl-names = "default";
 	current-speed = <115200>;
 	status = "okay";
+};
+
+&spi2 {
+	pinctrl-0 = <&spi2_sck_pb10 &spi2_mosi_pc3 &spi2_miso_pc2>;
+	pinctrl-names = "default";
+	status = "disabled"; 
+};
+
+&spi3 {
+	pinctrl-0 = <&spi3_sck_pc10 &spi3_mosi_pc12>;
+	pinctrl-names = "default";
+	status = "disabled";
+};
+
+/*
+zephyr_udc0: &usbotg_hs {
+	compatible = "st,stm32-otghs";
+	pinctrl-0 = <&usb_otg_hs_dp_pb15 &usb_otg_hs_dm_pb14>;
+	pinctrl-names = "default";
+	status = "okay";
+};
+*/
+zephyr_udc0: &usbotg_fs {
+	compatible = "st,stm32-otgfs";
+	pinctrl-0 = <&usb_otg_fs_dp_pa12 &usb_otg_fs_dm_pa11>;
+	pinctrl-names = "default";
+	status = "okay";
+};
+
+&can1 {
+	/* CAUTION: PB8 and PB9 may conflict with same pins of I2C1 */
+	pinctrl-0 = <&can1_rx_pb8 &can1_tx_pb9>;
+	pinctrl-names = "default";
+	phys = <&can_phy0>;
+	status = "okay";
+};
+
+&can2 {
+	pinctrl-0 = <&can2_rx_pb5 &can2_tx_pb6>;
+	pinctrl-names = "default";
+	phys = <&can_phy1>;
+	status = "disabled";
 };
 
 &flash0 {
